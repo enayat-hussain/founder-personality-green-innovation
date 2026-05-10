@@ -1,0 +1,15 @@
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local package library and generated working state
+r_libs/
+
+# Raw or restricted data
+final_analysis_dataset.csv
+final_data_with_all_controls.csv
+final_data_ready_for_analysis.csv
+
+# Optional local exports not needed for the public repo
+*.doc
+*.docx
