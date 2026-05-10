@@ -1,0 +1,17 @@
+Variable,Model1,Model2
+Conscientiousness,0.288 (0.069)***,0.271 (0.069)***
+Firm size,0.022 (0.008)**,0.023 (0.008)**
+Team (0/1),-0.218 (0.112),-0.231 (0.112)*
+Education (0-3),-0.113 (0.048)*,-0.105 (0.049)*
+R&D activity (0/1),0.100 (0.102),0.054 (0.103)
+Product innovation (0/1),0.315 (0.092)***,0.294 (0.092)**
+Industry: Manufacturing,0.394 (0.200)*,0.387 (0.201)
+Industry: Knowledge Services,-0.680 (0.190)***,-0.696 (0.190)***
+Industry: Other Services,-0.265 (0.176),-0.277 (0.176)
+Industry: Other,-0.067 (0.192),-0.079 (0.192)
+Openness (centered),NA,0.193 (0.059)**
+N,1419,1419
+R²,0.080,0.087
+Adjusted R²,0.073,0.080
+ΔR²,,0.007
+F-statistic,12.18,12.17

@@ -1,0 +1,18 @@
+Variable,Model1,Model2
+Breadth (control),0.445 (0.021)***,0.446 (0.022)***
+Openness,0.071 (0.031)*,0.073 (0.030)*
+Conscientiousness,NA,-0.022 (0.036)
+Firm size,0.001 (0.004),0.001 (0.004)
+Team (0/1),-0.014 (0.051),-0.014 (0.051)
+Education (0-3),0.015 (0.025),0.014 (0.025)
+R&D activity (0/1),0.007 (0.052),0.005 (0.053)
+Product innovation (0/1),0.109 (0.047)*,0.109 (0.047)*
+Industry: Manufacturing,-0.019 (0.107),-0.018 (0.107)
+Industry: Knowledge Services,-0.078 (0.099),-0.077 (0.099)
+Industry: Other Services,0.025 (0.094),0.026 (0.094)
+Industry: Other,0.005 (0.103),0.006 (0.103)
+N,1419,1419
+R²,0.472,0.472
+Adjusted R²,0.468,0.468
+ΔR²,,0.000
+F-statistic,114.36,104.82
