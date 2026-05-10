@@ -15,20 +15,14 @@ The empirical setting is the 2017 IAB/ZEW Start-up Panel.
 
 - `analysis.R` - final reproducible analysis pipeline for the reported models, tables, and plots
 - `Enayat_Hussain_Term_Paper.pdf` - final term paper
-- `Reflection_Report.pdf` - reflection report on the research process
 
 ## Included Outputs
 
-- `Table1_Descriptives.csv`
 - `Table2_Correlations.csv`
 - `Table3_H1_Results.csv`
 - `Table4_H2_Results.csv`
 - `Robustness_Comparison.csv`
 - `Correlation_Plot.png`
-- `Model2_H1_QQplot.png`
-- `Model2_H1_Residuals_vs_Fitted.png`
-- `Model2_H2_QQplot.png`
-- `Model2_H2_Residuals_vs_Fitted.png`
 
 ## Key Findings
 
@@ -38,7 +32,7 @@ The empirical setting is the 2017 IAB/ZEW Start-up Panel.
 
 ## Data Note
 
-The analysis dataset is not included in this repository. The project relies on data derived from the IAB/ZEW Start-up Panel, and the public repo is limited to the code, paper, reflection, and generated non-sensitive outputs.
+The analysis dataset is not included in this repository. The project relies on data derived from the IAB/ZEW Start-up Panel, and the public repo is limited to the code, paper, and selected non-sensitive outputs.
 
 ## Author
 

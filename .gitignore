@@ -13,3 +13,10 @@ final_data_ready_for_analysis.csv
 # Optional local exports not needed for the public repo
 *.doc
 *.docx
+Reflection_Report.pdf
+Table1_Descriptives.csv
+Table1_Descriptives.png
+Model2_H1_QQplot.png
+Model2_H1_Residuals_vs_Fitted.png
+Model2_H2_QQplot.png
+Model2_H2_Residuals_vs_Fitted.png
